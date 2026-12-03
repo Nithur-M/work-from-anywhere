@@ -4,15 +4,15 @@
                 </td>
                 <td width="300">
                     <h5>Winona</h5>
-                    <h3>Video Editor</h3>
+                    <h3>Advertising Marketing Designer</h3>
                 </td>
                 <td width="300">
-                    <code>figma</code><code>advertising</code><code>after effects</code><code>premiere pro</code>
+                    <code>figma</code><code>advertising</code><code>illustrator</code>
                 </td>
                 <td width="200">
                 <text>0 days ago</text>
                 </td>
                 <td width="100">
-                <a href="https://www.realworkfromanywhere.com/jobs/video-editor-winona-4102" align="right" target="_blank">Apply</a>
+                <a href="https://www.realworkfromanywhere.com/jobs/advertising-marketing-designer-winona-931" align="right" target="_blank">Apply</a>
                 </td>
             </tr></table>
