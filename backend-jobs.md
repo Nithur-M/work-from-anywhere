@@ -4,15 +4,15 @@
                 </td>
                 <td width="300">
                     <h5>Raya</h5>
-                    <h3>Senior Backend Engineer, Core Engagement</h3>
+                    <h3>Senior Backend Engineer, Places</h3>
                 </td>
                 <td width="300">
-                    <code>node.js</code><code>typescript</code>
+                    <code>redis</code><code>node.js</code><code>python</code><code>ruby</code>
                 </td>
                 <td width="200">
                 <text>0 days ago</text>
                 </td>
                 <td width="100">
-                <a href="https://www.realworkfromanywhere.com/jobs/senior-backend-engineer-core-engagement-raya-5507" align="right" target="_blank">Apply</a>
+                <a href="https://www.realworkfromanywhere.com/jobs/senior-backend-engineer-places-raya-4803" align="right" target="_blank">Apply</a>
                 </td>
             </tr></table>
