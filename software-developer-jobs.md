@@ -4,15 +4,15 @@
                 </td>
                 <td width="300">
                     <h5>Chess.com</h5>
-                    <h3>Engineering Manager, Chessable</h3>
+                    <h3>All-stack Engineer</h3>
                 </td>
                 <td width="300">
-                    <code>mysql</code><code>docker</code><code>kubernetes</code><code>php</code>
+                    <code>sql</code><code>redis</code><code>kubernetes</code><code>node.js</code>
                 </td>
                 <td width="200">
                 <text>0 days ago</text>
                 </td>
                 <td width="100">
-                <a href="https://www.realworkfromanywhere.com/jobs/engineering-manager-chessable-chess-com-2045" align="right" target="_blank">Apply</a>
+                <a href="https://www.realworkfromanywhere.com/jobs/all-stack-engineer-chess-com-9864" align="right" target="_blank">Apply</a>
                 </td>
             </tr></table>
